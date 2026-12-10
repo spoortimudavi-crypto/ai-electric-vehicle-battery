@@ -1,0 +1,6 @@
+{
+  "name": "AI Electric Vehicle Battery Safety & Thermal Anomaly Monitoring System",
+  "description": "60-second engineering project demonstration video and interactive telemetry showcase for an AI-powered EV lithium-ion battery thermal anomaly monitoring and IoT safety system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
